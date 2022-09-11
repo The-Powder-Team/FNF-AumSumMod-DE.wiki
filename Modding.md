@@ -1,9 +1,8 @@
 # Modding
 This mod's engine takes modding one step further with haxescript support, custom states and some new mod folders:
 
-Stages
-Credits
-Main Menu Assets
+* Stages
+* Credits
 
 ## Making Stages
 
