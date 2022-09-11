@@ -1,2 +1,2 @@
-# Under construction!
-Some pages aren't finished yet.
+# Join our discord server!
+[Join here!](https://discord.gg/gyDkTuXPPs)
